@@ -1,0 +1,11 @@
+[project]
+name = "auto-label"
+version = "0.1.0"
+description = "Auto label and word segmentation for Vietnamese Facebook comments using underthesea"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "underthesea>=9.2.0",
+    "streamlit>=1.55.0",
+    "pandas>=2.3.0",
+]
